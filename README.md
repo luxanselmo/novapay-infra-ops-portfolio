@@ -1,11 +1,11 @@
-![Capa](imagens/)
+![Capa](imagens/NOVAPAY - CAPA.png)
 
 # NovaPay — Avaliação de Infraestrutura na AWS conduzida com Agentes de IA
 
 **Papel:** Infrastructure & Operations Engineer · **Stack:** AWS · Claude Code · agentes de IA · AWS Systems Manager ·
 CloudWatch · Linux · Git/GitHub
 
-![Arquitetura da solução](Arquitetura.png)
+![Arquitetura da solução](imagens/Arquitetura.png)
 
 ## O problema
 Uma plataforma de pagamentos de um cenário real de fintech, implantada na minha própria conta AWS: um app serverless (API Gateway, Lambda, DynamoDB, S3) mais um servidor legado no EC2 que paga os lojistas toda noite. Sem documentação, sem inventário, e o administrador anterior tinha saído. O pedido da liderança de engenharia: "Me diz o que

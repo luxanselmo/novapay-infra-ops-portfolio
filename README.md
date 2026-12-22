@@ -23,12 +23,13 @@ a gente tem."
 | # | Risco | Evidência | Impacto |
 |---|---|---|---|
 | 1 | Disco 93% cheio (um log de debug que nunca para) | `df -h` pelo SSM | Quando enche, os pagamentos param |
-| 2 | Rotina de pagamentos agendada duas vezes | dois agendamentos em `/etc/cron.d` | Lojistas pagos duas vezes: [$ valor] em [N] noites |
-| 3 | SSH aberto para a internet com login de root, e uma página de admin antiga na porta 8081 com senha padrão | security group + configuração do `sshd` | Qualquer um pode tentar entrar, ou mudar para onde vão os pagamentos |
-| 4 | Backups parados há 90 dias, e nenhum saiu do servidor | pasta de backups + bucket de backups vazio | Não tem como recuperar os dados |
-| 5 | A API não tem nenhum alarme | alarmes do CloudWatch | Se o checkout quebrar, ninguém é avisado |
+| 2 | Rotina de pagamentos agendada duas vezes | dois agendamentos em `/etc/cron.d` | Lojistas pagos em dobro em 7 noites |
+| 3 | SSH (22) aberto para a internet (0.0.0.0/0) com login de root, e uma página de admin antiga na porta 8081 com senha padrão | security group + configuração do `sshd` | Qualquer um pode tentar entrar, ou mudar para onde vão os pagamentos |
+| 4 | Backups parados há 43 dias, e nenhum saiu do servidor | pasta de backups + bucket de backups vazio | Não tem como recuperar os dados |
+| 5 | A API (novapay-api) não tem nenhum alarme | alarmes do CloudWatch | Se o checkout quebrar, ninguém é avisado |
 
 - **Runbook de incidentes:** `RUNBOOK.md`, um cartão por risco (sintoma, como confirmar, correção segura, como verificar, quem chamar), validado por um segundo agente de revisão de segurança, independente.
+
 - **Plano de correção priorizado:** `FINDINGS.md`, uma página para a liderança de engenharia, ordenado por risco, em termos de negócio (dinheiro, clientes, dados).
 
 ## Evidências
@@ -45,13 +46,5 @@ a gente tem."
 2. O agente tem a identidade dele na AWS, limitada e somente leitura.
 3. Eu passo a avaliação para o agente `infra-engineer`, reviso o plano e aprovo.
 4. Eu reviso o inventário, o runbook e os achados, e faço o commit.
-
-## O que eu aprendi
-- [uma coisa sobre dirigir agentes de IA]
-- [uma coisa sobre revisar o plano de um agente e conferir os achados]
-- [uma coisa sobre servidores legados, runbooks ou resposta a incidentes]
-
----
-[Seu nome] · [link do seu LinkedIn] · [link do seu artigo no Medium]
 
 Construído na prática durante o AI Agents Bootcamp (The Cloud Bootcamp).

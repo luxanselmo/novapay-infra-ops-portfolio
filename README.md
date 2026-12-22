@@ -1,4 +1,4 @@
-![Capa](imagens/NOVAPAY - CAPA.png)
+![Capa](imagens/NOVAPAY\-\CAPA.png)
 
 # NovaPay — Avaliação de Infraestrutura na AWS conduzida com Agentes de IA
 

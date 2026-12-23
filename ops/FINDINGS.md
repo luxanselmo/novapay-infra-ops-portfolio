@@ -1,4 +1,4 @@
-# Achados de Infra & Operations · NovaPay - 16/12/2026
+# Achados NovaPay - 16/12/2026
 **Base:** `ops/INVENTORY.md` e `ops/RUNBOOK.md` 
 
 **Problemas identificado** no servidor legado de repasses (`novapay-payouts-legacy`) e na API de checkout
